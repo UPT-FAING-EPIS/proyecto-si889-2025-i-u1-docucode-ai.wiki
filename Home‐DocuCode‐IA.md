@@ -2,7 +2,11 @@ Welcome to the proyecto-si889-2025-i-u1-docucode-ai wiki!
 
 # DocuCode-AI Wiki  
 
-*(Estructura optimizada para GitHub Wiki)*  
+Integrantes:
+
+Jose Luis Jarro Cachi - 2020067148
+Farley Rodrigo Eduardo Viveros Blanco - 2020066896
+Ronal Daniel Lupaca Mamani - 202006146
 
 ---
 
